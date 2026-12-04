@@ -1,0 +1,174 @@
+# Model Context Protocol (MCP) – Beginner Guide
+
+## 1. What is MCP?
+
+**MCP (Model Context Protocol)** is an open standard that allows AI applications to connect with external tools, databases, files, and services.
+
+In simple words, MCP helps AI models interact with the outside world instead of only generating text.
+
+**Real-Life Example:**
+
+Imagine you have an AI assistant. You ask:
+
+"Check my weather and tell me today's temperature."
+
+- Without MCP: AI may not have access to live weather information.
+- With MCP: AI can connect to a weather tool through an MCP server and get real-time information.
+
+## 2. Why Do We Need MCP?
+
+MCP helps AI applications to:
+
+- Connect with external tools.
+- Access files and databases.
+- Retrieve real-time information.
+- Perform actions using external services.
+- Reduce the need for custom integrations.
+
+## 3. MCP Architecture
+
+MCP follows a client-server architecture.
+
+There are three main components:
+
+### 1. MCP Host
+The application where the AI assistant runs.
+
+Examples:
+- Claude Desktop
+- AI-powered applications
+- VS Code
+
+### 2. MCP Client
+The component inside the host that communicates with an MCP server using the MCP protocol.
+
+### 3. MCP Server
+A program that provides tools, resources, and prompts to AI applications.
+
+Examples:
+- Weather MCP Server
+- Database MCP Server
+- File System MCP Server
+
+### Architecture Flow
+
+User → MCP Host → MCP Client → MCP Server → External Tool / Database
+
+The response travels back through the same connection to the AI application.
+
+## 4. Important Components of MCP
+
+MCP provides three important capabilities:
+
+### A. Tools
+Tools allow AI models to perform actions.
+
+Examples:
+- Search the web.
+- Send an email.
+- Execute a database query.
+- Read or write a file.
+
+### B. Resources
+Resources provide data or context to AI applications.
+
+Examples:
+- Documents
+- Database records
+- Text files
+- Application data
+
+### C. Prompts
+Prompts are reusable templates that help users perform specific tasks.
+
+Examples:
+- Summarize a document.
+- Analyze sales data.
+- Generate a report.
+
+## 5. How Does MCP Work?
+
+1. User sends a request to an AI assistant.
+2. AI understands the user's request.
+3. MCP Client communicates with the MCP Server.
+4. MCP Server provides available tools or resources.
+5. AI selects and uses the appropriate tool.
+6. MCP Server executes the requested operation.
+7. The result is returned to the AI assistant.
+8. AI generates the final response.
+
+## 6. MCP vs Traditional API
+
+| MCP | Traditional API |
+|---|---|
+| Standard protocol for AI application integration | Interface for software communication |
+| Provides standardized tool discovery | Usually requires API-specific integration |
+| Supports tools, resources, and prompts | Provides endpoints and operations |
+| Designed for AI context and interaction | Designed for general application communication |
+
+## 7. Technologies Used in MCP Development
+
+- Python
+- JavaScript / TypeScript
+- FastMCP
+- MCP SDK
+- LLMs (Large Language Models)
+- Claude / ChatGPT-compatible MCP clients
+
+## 8. Simple MCP Example
+
+Imagine creating a Weather MCP Server.
+
+The server provides a tool called `get_weather`.
+
+User asks:
+
+"What is the weather in Mumbai?"
+
+Workflow:
+
+1. AI receives the question.
+2. AI identifies the need for weather information.
+3. MCP Client communicates with the Weather MCP Server.
+4. Server executes the `get_weather` tool.
+5. Weather information is returned.
+6. AI explains the weather to the user.
+
+## 9. Applications of MCP
+
+- AI-powered personal assistants.
+- Database-connected chatbots.
+- File management assistants.
+- AI coding assistants.
+- Business automation.
+- Data analysis assistants.
+- Customer support chatbots.
+
+## 10. Advantages of MCP
+
+- Standardized AI integration.
+- Reusable tools and resources.
+- Easy connection with external services.
+- Reduces custom integration work.
+- Helps build more capable AI assistants.
+
+## 11. Conclusion
+
+MCP (Model Context Protocol) is an important technology in the Generative AI ecosystem. It provides a standardized way for AI applications to connect with external tools, resources, and services.
+
+It helps developers build AI assistants that can not only understand questions but also interact with external systems and perform useful tasks.
+
+## 12. Useful Learning Resources
+
+- Official MCP Documentation: https://modelcontextprotocol.io/
+- MCP GitHub: https://github.com/modelcontextprotocol
+- Python SDK: https://github.com/modelcontextprotocol/python-sdk
+- FastMCP: https://github.com/jlowin/fastmcp
+
+---
+
+**Author:** Abhay Tangde
+
+**Topic:** Generative AI | Model Context Protocol (MCP)
+
+**Level:** Beginner
